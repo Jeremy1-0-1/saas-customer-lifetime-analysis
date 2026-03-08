@@ -1,0 +1,501 @@
+customer_id,signup_date,country,plan,churn_reason
+1,2022/08/17,UK,Basic,
+2,2023/04/03,Australia,Basic,
+3,2022/06/28,USA,Premium,
+4,2022/07/11,Australia,Basic,Lack of Features
+5,2024/05/09,Canada,Basic,
+6,2022/01/14,Canada,Basic,
+7,2023/07/24,USA,Basic,Price
+8,2024/02/18,Canada,Basic,
+9,2023/06/26,Australia,Basic,
+10,2022/09/13,Australia,Pro,Competitor
+11,2023/01/29,USA,Premium,Competitor
+12,2023/04/22,Germany,Basic,
+13,2024/01/18,UK,Basic,
+14,2023/07/01,USA,Premium,
+15,2022/12/17,UK,Premium,
+16,2024/08/04,Canada,Pro,Lack of Features
+17,2022/04/25,Canada,Basic,
+18,2024/04/01,Germany,Pro,Lack of Features
+19,2024/03/21,Canada,Premium,
+20,2022/10/13,Australia,Basic,
+21,2023/06/23,Australia,Premium,
+22,2024/03/28,USA,Pro,Customer Support
+23,2022/04/07,Australia,Basic,Customer Support
+24,2022/05/11,Germany,Pro,
+25,2024/12/19,USA,Pro,
+26,2022/08/23,Canada,Premium,
+27,2023/11/28,USA,Basic,Customer Support
+28,2023/06/24,Australia,Premium,
+29,2022/08/06,UK,Premium,Lack of Features
+30,2024/02/05,Australia,Basic,
+31,2022/01/02,USA,Premium,
+32,2022/08/18,Canada,Pro,
+33,2023/05/06,Germany,Basic,Price
+34,2022/05/22,UK,Premium,
+35,2024/08/31,UK,Premium,Customer Support
+36,2023/02/16,Canada,Premium,
+37,2024/06/16,UK,Premium,
+38,2023/04/06,Australia,Basic,
+39,2023/04/17,UK,Premium,Price
+40,2022/05/19,USA,Basic,
+41,2024/11/18,Australia,Basic,Lack of Features
+42,2022/09/28,Australia,Premium,
+43,2024/08/26,Germany,Basic,
+44,2023/01/25,Germany,Basic,Competitor
+45,2024/04/21,USA,Pro,
+46,2022/07/21,Canada,Basic,
+47,2022/08/12,UK,Basic,Customer Support
+48,2024/05/14,Germany,Basic,Price
+49,2022/07/20,Australia,Basic,
+50,2022/01/31,UK,Basic,
+51,2022/12/07,UK,Pro,
+52,2024/04/01,Canada,Basic,Customer Support
+53,2024/07/20,Australia,Pro,
+54,2024/09/23,Australia,Basic,Price
+55,2022/05/05,USA,Premium,
+56,2024/09/03,Australia,Premium,
+57,2022/11/19,USA,Basic,
+58,2023/01/16,UK,Basic,
+59,2024/04/06,Australia,Basic,
+60,2023/05/20,Australia,Premium,
+61,2022/06/17,Australia,Pro,
+62,2024/12/06,UK,Pro,
+63,2023/10/06,Germany,Basic,Competitor
+64,2023/10/10,Australia,Basic,Price
+65,2023/03/13,UK,Premium,Price
+66,2024/01/27,Australia,Pro,Competitor
+67,2024/12/19,Australia,Basic,
+68,2023/09/06,USA,Premium,Competitor
+69,2022/08/08,Canada,Premium,
+70,2023/08/01,Canada,Premium,Lack of Features
+71,2024/11/01,Germany,Pro,Price
+72,2023/07/21,UK,Basic,Competitor
+73,2024/06/23,Australia,Premium,
+74,2022/01/20,Canada,Basic,Price
+75,2022/10/31,USA,Pro,Competitor
+76,2024/01/03,USA,Basic,
+77,2023/12/26,Germany,Premium,
+78,2022/11/13,UK,Basic,
+79,2024/04/24,UK,Basic,Customer Support
+80,2023/07/01,USA,Basic,
+81,2024/02/23,UK,Basic,
+82,2023/02/13,UK,Pro,
+83,2023/04/02,Germany,Basic,
+84,2023/11/04,Canada,Pro,
+85,2023/12/21,Australia,Premium,
+86,2023/11/10,Australia,Basic,Lack of Features
+87,2023/06/28,Canada,Basic,Competitor
+88,2024/06/12,USA,Premium,
+89,2024/02/28,USA,Premium,Customer Support
+90,2024/11/30,UK,Premium,
+91,2024/01/16,USA,Pro,Competitor
+92,2023/09/08,Germany,Premium,
+93,2023/10/31,Australia,Pro,
+94,2022/09/18,Germany,Basic,
+95,2022/12/23,Germany,Premium,
+96,2022/01/01,Germany,Pro,Competitor
+97,2024/06/23,Australia,Pro,
+98,2024/08/27,Australia,Premium,Competitor
+99,2023/11/18,UK,Basic,
+100,2023/09/28,UK,Basic,
+101,2022/02/20,Germany,Basic,Price
+102,2024/04/28,Germany,Premium,
+103,2024/10/09,Germany,Pro,Price
+104,2023/03/25,Australia,Basic,
+105,2024/08/09,USA,Basic,
+106,2024/07/23,Australia,Basic,
+107,2023/10/12,Australia,Pro,
+108,2024/05/23,UK,Premium,
+109,2024/08/30,Australia,Pro,Competitor
+110,2024/09/19,Canada,Premium,Price
+111,2023/04/26,Australia,Pro,
+112,2022/06/15,UK,Basic,Lack of Features
+113,2022/05/12,Australia,Pro,
+114,2024/08/12,Australia,Pro,Customer Support
+115,2022/02/10,USA,Premium,
+116,2023/12/22,Germany,Pro,
+117,2023/03/28,USA,Pro,Customer Support
+118,2024/03/07,Germany,Pro,
+119,2022/12/05,Australia,Pro,
+120,2024/12/29,Australia,Basic,
+121,2022/02/25,UK,Basic,
+122,2024/08/03,UK,Basic,Competitor
+123,2024/07/20,Germany,Pro,
+124,2023/07/24,USA,Pro,Customer Support
+125,2022/04/17,USA,Pro,Price
+126,2023/05/22,Australia,Basic,
+127,2022/11/09,Germany,Basic,Lack of Features
+128,2023/06/09,Canada,Pro,Lack of Features
+129,2022/08/10,Germany,Premium,Customer Support
+130,2023/02/11,UK,Basic,
+131,2022/07/28,Australia,Premium,
+132,2022/09/05,Canada,Premium,
+133,2024/12/27,USA,Pro,
+134,2024/11/02,Germany,Premium,
+135,2024/09/30,Canada,Basic,
+136,2024/07/30,Australia,Premium,Competitor
+137,2024/09/17,Australia,Pro,
+138,2023/07/04,USA,Pro,
+139,2023/07/26,Canada,Pro,Customer Support
+140,2022/02/28,UK,Pro,
+141,2024/09/25,Canada,Basic,
+142,2023/11/29,Canada,Pro,
+143,2022/01/21,USA,Premium,
+144,2023/05/10,Australia,Premium,
+145,2023/05/08,Germany,Premium,
+146,2024/07/06,UK,Basic,Customer Support
+147,2023/09/20,Germany,Premium,
+148,2024/12/23,Australia,Pro,
+149,2023/11/09,Canada,Pro,
+150,2023/09/20,USA,Pro,Competitor
+151,2023/01/15,Australia,Basic,Competitor
+152,2024/12/10,Canada,Premium,Lack of Features
+153,2023/04/11,Canada,Pro,Lack of Features
+154,2022/04/04,UK,Basic,
+155,2024/10/02,Australia,Basic,
+156,2023/08/06,Canada,Pro,
+157,2023/01/13,USA,Basic,Price
+158,2024/03/31,UK,Pro,Lack of Features
+159,2023/09/15,USA,Basic,
+160,2024/05/02,Australia,Premium,
+161,2023/04/08,Germany,Premium,
+162,2023/09/01,Canada,Premium,
+163,2022/05/04,USA,Premium,
+164,2023/03/02,UK,Premium,Lack of Features
+165,2022/12/22,Germany,Premium,Customer Support
+166,2024/08/20,Germany,Pro,Competitor
+167,2022/05/26,Germany,Premium,Lack of Features
+168,2022/08/24,UK,Premium,Competitor
+169,2022/05/27,Germany,Basic,Competitor
+170,2022/09/12,Germany,Pro,
+171,2023/07/12,Germany,Premium,
+172,2022/06/14,Australia,Premium,Competitor
+173,2023/05/28,Australia,Basic,Competitor
+174,2022/03/24,Germany,Basic,
+175,2023/07/24,Germany,Basic,
+176,2024/10/04,Germany,Basic,
+177,2023/11/14,UK,Pro,
+178,2023/11/07,Canada,Pro,
+179,2024/03/31,Canada,Premium,Competitor
+180,2023/10/25,Germany,Basic,
+181,2024/11/19,Australia,Basic,
+182,2024/08/04,Australia,Pro,Competitor
+183,2024/10/17,USA,Premium,
+184,2023/02/21,Canada,Pro,
+185,2024/06/16,USA,Premium,
+186,2023/05/06,Australia,Premium,Price
+187,2024/04/15,USA,Basic,Customer Support
+188,2022/11/12,Canada,Pro,
+189,2024/11/08,UK,Premium,Customer Support
+190,2024/07/24,USA,Premium,Lack of Features
+191,2023/07/20,Australia,Pro,
+192,2023/07/02,UK,Basic,Customer Support
+193,2024/07/03,Canada,Premium,
+194,2024/02/12,UK,Pro,
+195,2023/05/05,Germany,Premium,
+196,2022/03/31,Germany,Pro,
+197,2024/03/01,UK,Premium,
+198,2024/10/11,Germany,Basic,Price
+199,2022/07/24,USA,Premium,
+200,2022/10/23,UK,Pro,
+201,2022/06/03,Canada,Pro,
+202,2023/11/25,USA,Premium,
+203,2023/11/04,Germany,Premium,
+204,2023/10/11,Germany,Premium,
+205,2022/03/15,USA,Premium,Lack of Features
+206,2024/06/07,USA,Basic,
+207,2024/06/27,USA,Basic,
+208,2022/04/05,Canada,Pro,
+209,2024/01/05,UK,Pro,
+210,2024/12/23,UK,Pro,
+211,2022/12/15,Germany,Basic,Lack of Features
+212,2022/10/21,Canada,Basic,
+213,2024/07/30,Germany,Pro,
+214,2023/08/13,USA,Premium,
+215,2024/06/23,Canada,Pro,
+216,2024/05/18,Germany,Premium,Lack of Features
+217,2024/09/16,Canada,Basic,Competitor
+218,2022/02/14,USA,Premium,
+219,2022/04/11,Canada,Premium,
+220,2023/04/17,UK,Premium,
+221,2023/01/25,USA,Premium,Price
+222,2023/09/25,USA,Pro,Lack of Features
+223,2023/08/28,UK,Pro,
+224,2023/02/16,Canada,Basic,
+225,2024/12/23,UK,Premium,
+226,2023/06/11,Canada,Pro,
+227,2023/11/25,USA,Basic,
+228,2022/10/16,Germany,Basic,
+229,2024/01/20,USA,Basic,
+230,2023/06/26,Australia,Premium,Competitor
+231,2024/02/20,USA,Premium,
+232,2023/04/24,USA,Pro,Lack of Features
+233,2024/08/08,Germany,Premium,
+234,2022/08/27,Germany,Basic,Competitor
+235,2022/08/26,Germany,Basic,Lack of Features
+236,2024/07/18,Australia,Pro,
+237,2024/05/08,UK,Premium,
+238,2024/04/29,Canada,Premium,Customer Support
+239,2022/03/09,Germany,Premium,
+240,2024/06/29,USA,Basic,
+241,2024/01/23,Canada,Premium,
+242,2022/05/05,USA,Pro,Customer Support
+243,2023/03/11,USA,Premium,
+244,2022/04/14,USA,Pro,Lack of Features
+245,2023/03/01,UK,Premium,Competitor
+246,2022/01/06,UK,Pro,
+247,2022/09/24,USA,Premium,Price
+248,2022/09/27,UK,Basic,
+249,2023/10/26,Germany,Basic,Lack of Features
+250,2024/12/13,Germany,Basic,
+251,2024/07/07,USA,Pro,
+252,2024/07/14,Germany,Premium,Competitor
+253,2022/03/05,Germany,Basic,
+254,2024/05/23,USA,Premium,Price
+255,2023/10/22,Australia,Premium,Competitor
+256,2023/10/28,Australia,Pro,
+257,2023/08/27,Germany,Pro,
+258,2022/07/23,Germany,Premium,Lack of Features
+259,2024/07/13,Germany,Basic,
+260,2024/03/27,Canada,Pro,
+261,2024/05/24,Canada,Pro,
+262,2022/11/09,USA,Premium,
+263,2022/07/06,UK,Basic,Competitor
+264,2022/05/03,Australia,Premium,
+265,2023/11/07,USA,Premium,Customer Support
+266,2023/08/13,USA,Premium,
+267,2024/11/05,USA,Basic,Lack of Features
+268,2023/12/19,Canada,Premium,
+269,2023/04/09,Australia,Pro,
+270,2022/02/23,Canada,Premium,
+271,2022/03/01,Canada,Basic,Competitor
+272,2022/01/13,Australia,Basic,
+273,2024/03/31,Australia,Basic,Price
+274,2023/03/17,Canada,Pro,
+275,2022/11/19,Canada,Pro,
+276,2022/06/23,Canada,Basic,Price
+277,2024/06/26,Australia,Premium,
+278,2024/06/24,Canada,Pro,Price
+279,2024/05/30,USA,Basic,Competitor
+280,2023/03/28,USA,Pro,
+281,2022/01/16,UK,Basic,
+282,2022/10/09,Germany,Pro,Price
+283,2024/05/31,Australia,Basic,Lack of Features
+284,2023/12/27,USA,Basic,
+285,2024/06/12,USA,Basic,
+286,2023/10/04,Germany,Premium,
+287,2024/05/05,UK,Pro,Competitor
+288,2024/07/31,USA,Premium,
+289,2024/06/13,Germany,Basic,Price
+290,2023/09/28,Canada,Premium,
+291,2022/12/11,USA,Basic,
+292,2024/12/22,UK,Premium,Competitor
+293,2023/04/29,Australia,Basic,Lack of Features
+294,2022/11/10,Australia,Premium,Customer Support
+295,2024/07/08,Australia,Premium,
+296,2023/10/24,Germany,Premium,
+297,2022/05/20,Canada,Pro,
+298,2023/07/17,Canada,Premium,Price
+299,2024/08/03,USA,Pro,Competitor
+300,2022/07/04,Germany,Premium,
+301,2024/08/05,USA,Premium,
+302,2024/07/10,Canada,Premium,
+303,2024/09/01,USA,Premium,Customer Support
+304,2023/12/05,UK,Premium,Price
+305,2024/06/15,Australia,Pro,
+306,2022/11/22,Canada,Pro,
+307,2024/03/04,Australia,Pro,
+308,2022/04/18,USA,Premium,
+309,2023/11/07,Germany,Basic,
+310,2023/08/05,Australia,Pro,
+311,2022/11/04,Canada,Pro,Competitor
+312,2024/03/13,USA,Basic,
+313,2023/09/27,Canada,Premium,
+314,2022/09/19,Australia,Premium,
+315,2022/07/11,Australia,Premium,
+316,2024/01/12,UK,Basic,
+317,2023/03/15,Germany,Pro,
+318,2023/01/29,UK,Basic,
+319,2022/06/08,USA,Pro,
+320,2024/11/05,Australia,Premium,
+321,2022/03/19,Australia,Premium,
+322,2022/09/26,UK,Premium,
+323,2023/01/06,UK,Premium,
+324,2024/06/15,UK,Basic,
+325,2024/06/28,Australia,Premium,Lack of Features
+326,2023/05/05,Germany,Pro,
+327,2023/02/02,Australia,Pro,
+328,2024/06/21,Germany,Pro,
+329,2024/10/26,UK,Premium,
+330,2023/02/13,Germany,Premium,Price
+331,2024/01/31,Australia,Premium,
+332,2022/09/13,Germany,Pro,Competitor
+333,2024/11/17,USA,Basic,
+334,2023/03/31,USA,Pro,
+335,2024/04/29,Canada,Basic,
+336,2023/04/28,Canada,Pro,
+337,2023/04/05,USA,Basic,
+338,2023/11/18,UK,Basic,Customer Support
+339,2024/08/18,USA,Pro,
+340,2022/02/08,USA,Pro,Customer Support
+341,2023/08/14,USA,Basic,
+342,2023/05/04,Australia,Pro,
+343,2024/07/25,Australia,Basic,Price
+344,2023/05/11,Australia,Premium,Price
+345,2023/12/24,UK,Basic,
+346,2022/06/25,USA,Premium,
+347,2024/12/13,Australia,Premium,
+348,2022/02/11,USA,Pro,
+349,2024/03/03,USA,Pro,Competitor
+350,2023/12/08,USA,Basic,
+351,2023/11/12,UK,Basic,Competitor
+352,2024/08/09,UK,Premium,
+353,2022/10/04,Germany,Basic,
+354,2022/03/17,Canada,Pro,Price
+355,2023/09/28,Australia,Premium,
+356,2024/08/27,Canada,Pro,Competitor
+357,2022/04/08,USA,Premium,
+358,2024/01/24,Germany,Pro,
+359,2024/03/02,Germany,Pro,
+360,2024/10/15,Australia,Pro,
+361,2023/07/01,USA,Basic,
+362,2024/05/31,UK,Premium,
+363,2023/08/25,Canada,Pro,Competitor
+364,2024/07/02,UK,Premium,
+365,2024/06/28,Canada,Pro,
+366,2024/06/09,USA,Pro,
+367,2022/06/03,Canada,Premium,
+368,2024/11/16,USA,Premium,
+369,2022/10/20,Germany,Premium,
+370,2022/03/13,Germany,Basic,Competitor
+371,2022/03/08,Canada,Premium,Competitor
+372,2024/06/28,Australia,Basic,
+373,2024/01/22,Canada,Pro,
+374,2023/05/27,Australia,Basic,Customer Support
+375,2024/03/03,UK,Premium,Customer Support
+376,2023/08/08,Germany,Premium,
+377,2023/02/14,UK,Basic,Customer Support
+378,2024/06/30,Canada,Basic,
+379,2023/12/13,Canada,Premium,Competitor
+380,2022/11/19,UK,Premium,
+381,2024/01/11,UK,Premium,Lack of Features
+382,2024/10/08,Australia,Basic,
+383,2024/01/26,Australia,Pro,
+384,2022/09/23,USA,Premium,
+385,2023/09/26,Germany,Pro,
+386,2024/12/12,Australia,Pro,
+387,2022/06/01,USA,Basic,
+388,2024/07/10,Canada,Pro,
+389,2022/09/20,UK,Premium,
+390,2022/09/22,USA,Pro,
+391,2022/09/12,Canada,Premium,Lack of Features
+392,2023/04/07,Australia,Pro,
+393,2023/08/05,UK,Basic,Competitor
+394,2023/09/13,Australia,Premium,
+395,2022/12/12,UK,Premium,
+396,2022/12/17,Australia,Premium,
+397,2023/11/23,USA,Premium,Price
+398,2023/06/27,Germany,Premium,Price
+399,2023/08/17,Germany,Premium,
+400,2023/05/17,Germany,Premium,
+401,2022/05/30,Germany,Premium,Customer Support
+402,2024/08/09,UK,Basic,
+403,2023/10/03,Canada,Premium,
+404,2024/03/27,Australia,Basic,
+405,2022/08/06,Germany,Pro,Competitor
+406,2023/05/23,Australia,Basic,Customer Support
+407,2024/05/06,UK,Basic,
+408,2023/11/02,UK,Premium,
+409,2022/11/23,Germany,Pro,
+410,2024/10/18,USA,Pro,
+411,2024/03/16,UK,Premium,
+412,2023/03/17,USA,Premium,
+413,2023/07/31,Germany,Pro,
+414,2023/08/09,UK,Premium,Customer Support
+415,2023/06/26,Germany,Premium,
+416,2024/01/20,Australia,Basic,
+417,2023/02/03,USA,Pro,
+418,2024/03/02,Australia,Premium,
+419,2023/07/27,USA,Premium,
+420,2022/09/21,Canada,Basic,
+421,2024/01/19,Australia,Basic,Customer Support
+422,2022/03/24,Australia,Basic,Customer Support
+423,2024/07/24,Australia,Basic,
+424,2022/10/14,Canada,Pro,
+425,2022/11/29,Canada,Pro,
+426,2023/11/20,Australia,Premium,
+427,2024/09/30,Germany,Premium,
+428,2022/02/04,USA,Pro,
+429,2024/05/03,USA,Premium,
+430,2024/08/29,Australia,Pro,
+431,2023/04/12,Australia,Premium,Lack of Features
+432,2024/02/18,UK,Basic,
+433,2022/03/06,USA,Premium,
+434,2023/01/26,Germany,Basic,
+435,2022/11/07,Germany,Pro,
+436,2024/10/24,USA,Premium,
+437,2022/10/10,Australia,Premium,Customer Support
+438,2024/02/11,Germany,Pro,
+439,2024/12/27,Canada,Pro,
+440,2024/09/18,Canada,Basic,
+441,2023/09/04,Canada,Basic,
+442,2023/08/15,Germany,Premium,Competitor
+443,2023/12/16,Canada,Premium,
+444,2023/08/13,Australia,Basic,
+445,2024/02/17,UK,Pro,
+446,2023/08/18,Germany,Basic,Competitor
+447,2023/06/10,UK,Premium,
+448,2023/07/10,UK,Premium,
+449,2022/08/12,UK,Premium,
+450,2023/05/12,Australia,Basic,
+451,2023/04/08,Canada,Premium,Customer Support
+452,2024/08/25,UK,Basic,
+453,2022/01/11,UK,Premium,
+454,2024/04/13,Germany,Premium,
+455,2024/09/04,Canada,Premium,Competitor
+456,2022/05/02,UK,Basic,
+457,2024/12/31,USA,Premium,
+458,2022/12/25,UK,Pro,
+459,2022/03/16,UK,Pro,
+460,2023/08/16,Canada,Basic,Competitor
+461,2024/07/19,Germany,Premium,
+462,2022/10/02,UK,Premium,
+463,2022/08/19,UK,Pro,Competitor
+464,2022/01/29,Canada,Premium,
+465,2023/01/31,Germany,Basic,
+466,2024/05/25,Germany,Premium,
+467,2022/07/15,Germany,Basic,
+468,2023/10/25,Germany,Basic,Lack of Features
+469,2023/07/01,Australia,Pro,
+470,2022/01/24,UK,Pro,
+471,2022/05/08,Germany,Premium,Lack of Features
+472,2024/10/26,USA,Premium,
+473,2023/08/28,UK,Pro,
+474,2022/10/01,Australia,Pro,Customer Support
+475,2024/08/22,UK,Premium,
+476,2023/05/22,USA,Premium,
+477,2024/12/12,Canada,Pro,
+478,2022/06/09,Australia,Premium,Lack of Features
+479,2022/11/03,Australia,Basic,
+480,2024/06/23,Australia,Basic,
+481,2024/09/28,Germany,Basic,
+482,2022/04/24,Australia,Pro,Customer Support
+483,2022/04/29,Canada,Premium,
+484,2022/02/14,Australia,Pro,Lack of Features
+485,2022/05/30,USA,Basic,
+486,2022/05/04,Germany,Basic,
+487,2022/03/06,UK,Pro,
+488,2024/05/10,Germany,Pro,
+489,2024/07/07,Australia,Pro,
+490,2022/09/30,USA,Premium,
+491,2023/01/01,UK,Premium,
+492,2023/04/02,Canada,Basic,
+493,2024/08/06,Germany,Premium,
+494,2024/12/25,UK,Pro,
+495,2024/08/01,USA,Pro,Price
+496,2024/05/08,USA,Premium,
+497,2023/05/08,Australia,Basic,Customer Support
+498,2022/04/10,Germany,Basic,
+499,2024/06/17,USA,Basic,
+500,2022/10/14,UK,Premium,
